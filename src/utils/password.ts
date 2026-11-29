@@ -9,3 +9,4 @@ export function hashPassword(plain: string): string {
 export function comparePassword(plain: string, hash: string): boolean {
   return bcrypt.compareSync(plain, hash);
 }
+// diubah oleh bila
